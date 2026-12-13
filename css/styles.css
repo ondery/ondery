@@ -1675,6 +1675,10 @@ html.js .hero-actions { opacity: 0; animation: fadeUp 0.7s var(--ease-out) 0.75s
   color: var(--accent-bright);
 }
 
+.project-body > .project-link + .project-link {
+  margin-top: 8px;
+}
+
 /* ═══════════════════════════════════════════════════════════════
    Contact
    ═══════════════════════════════════════════════════════════════ */
