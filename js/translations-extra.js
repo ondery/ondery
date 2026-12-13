@@ -46,6 +46,11 @@
         syncDesc:
           "VS Code and Cursor sidebar for Git and GitHub actions across many repositories. Sync is only one step.",
         viewSync: "Multi Repo Sync source on GitHub",
+        magicTitle: "Magic 8 Ball",
+        magicDesc:
+          "Liquid physics with your phone's motion sensors, 19 languages, and a glossy Scriptable iPhone widget.",
+        viewMagicDemo: "Magic 8 Ball live demo",
+        viewMagic: "Magic 8 Ball source on GitHub",
         viewEskici: "Eskici organization on GitHub (private)",
         viewTahsilat: "Tahsilat Orkestra organization on GitHub (private)",
         viewGolder: "Golder organization on GitHub (private)",
@@ -108,6 +113,11 @@
         syncDesc:
           "Birçok depoda Git ve GitHub işlemleri için VS Code ve Cursor kenar çubuğu. Depoları ve adımları siz seçersiniz; senkronizasyon bunlardan yalnızca biridir.",
         viewSync: "Multi Repo Sync kaynak kodu (GitHub)",
+        magicTitle: "Magic 8 Ball",
+        magicDesc:
+          "Telefonun hareket sensörleriyle sıvı fiziği, 19 dil ve parlak bir Scriptable iPhone widget'ı.",
+        viewMagicDemo: "Magic 8 Ball canlı demo",
+        viewMagic: "Magic 8 Ball kaynak kodu (GitHub)",
         viewEskici: "Eskici GitHub organizasyonu (özel)",
         viewTahsilat: "Tahsilat Orkestra GitHub organizasyonu (özel)",
         viewGolder: "Golder GitHub organizasyonu (özel)",
@@ -170,6 +180,11 @@
         syncDesc:
           "Barre latérale VS Code et Cursor pour les actions Git et GitHub sur plusieurs dépôts. Vous choisissez les dépôts et les étapes ; la synchronisation n'en est qu'une.",
         viewSync: "Code source de Multi Repo Sync sur GitHub",
+        magicTitle: "Magic 8 Ball",
+        magicDesc:
+          "Physique des liquides avec les capteurs de mouvement du téléphone, 19 langues et un widget iPhone Scriptable brillant.",
+        viewMagicDemo: "Démo en ligne de Magic 8 Ball",
+        viewMagic: "Code source de Magic 8 Ball sur GitHub",
         viewEskici: "Organisation GitHub d'Eskici (privée)",
         viewTahsilat: "Organisation GitHub de Tahsilat Orkestra (privée)",
         viewGolder: "Organisation GitHub de Golder (privée)",

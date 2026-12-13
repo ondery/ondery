@@ -93,6 +93,7 @@ Supports **English**, **Turkish**, and **French** · **Dark / Light** theme togg
 | 🌐 **[Quick Translator](https://github.com/ondery/quick-translator)** <sub>Open source</sub> | Lightweight Chrome extension translating selected text and whole pages in place, with text-to-speech. | JavaScript, Chrome Manifest V3 |
 | 🎯 **[Trainer Studio](https://github.com/ondery/TrainerStudio)** <sub>Open source</sub> | Local, browser-based studio for labeling images and training custom YOLO object-detection models, with a guided step-by-step mode and an expert mode. | Python, Ultralytics YOLO, PyTorch |
 | 🔁 **[Multi Repo Sync](https://github.com/ondery/multi-repo-sync)** <sub>Open source</sub> | VS Code and Cursor sidebar for Git and GitHub actions across many repositories. Sync is only one step. | TypeScript, VS Code |
+| 🎱 **[Magic 8 Ball](https://github.com/ondery/magic8ball)** <sub>Open source</sub> | Liquid physics with your phone's motion sensors, 19 languages, and a glossy Scriptable iPhone widget. | HTML, Scriptable |
 | ⚖️ **LawToolsAI** | Multi-tenant legal AI platform (Founder) | Next.js, LangGraph, MCP, RAG, Prisma |
 | 🔍 **[RAGFlow](https://github.com/ondery/ragflow)** | Open-source RAG engine development | Go, Python |
 | 📄 **[ONLYOFFICE](https://github.com/ondery/DocumentServer)** | Document server integration | JavaScript, Node.js |
