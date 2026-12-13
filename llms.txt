@@ -34,6 +34,7 @@ The portfolio UI is one URL with English, Turkish, and French copy. English is t
 - [Quick Translator](https://github.com/ondery/quick-translator): open-source Chrome extension that translates selected text and pages in place, with text-to-speech.
 - [Trainer Studio](https://github.com/ondery/TrainerStudio): public, open-source, local-first studio for labeling images and training custom YOLO object-detection models, with a guided step-by-step mode and an expert mode.
 - [Multi Repo Sync](https://github.com/ondery/multi-repo-sync): public, open-source VS Code and Cursor sidebar for Git and GitHub actions across many repositories. Sync is only one step.
+- [Magic 8 Ball](https://github.com/ondery/magic8ball): open-source web app with liquid physics driven by the phone's motion sensors, 19 languages, and a glossy Scriptable iPhone widget. Live demo: https://ondery.github.io/magic8ball/
 
 ## Optional
 

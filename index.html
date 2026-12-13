@@ -53,7 +53,7 @@
   <link rel="preload" as="image" href="https://avatars.githubusercontent.com/u/7957487?s=640&v=4" fetchpriority="high">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;450;500;550;600&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;450;500;550;600&display=swap"></noscript>
-  <link rel="stylesheet" href="css/styles.css?v=5">
+  <link rel="stylesheet" href="css/styles.css?v=6">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
@@ -229,6 +229,14 @@
     },
     {
       "@type": "SoftwareApplication",
+      "name": "Magic 8 Ball",
+      "url": "https://ondery.github.io/magic8ball/",
+      "sameAs": "https://github.com/ondery/magic8ball",
+      "description": "Liquid physics with your phone's motion sensors, 19 languages, and a glossy Scriptable iPhone widget.",
+      "applicationCategory": "EntertainmentApplication"
+    },
+    {
+      "@type": "SoftwareApplication",
       "@id": "https://ondery.github.io/ondery/#bluetree",
       "name": "Bluetree",
       "alternateName": "LawToolsAI",
@@ -261,6 +269,12 @@
           "position": 3,
           "name": "Multi Repo Sync",
           "url": "https://github.com/ondery/multi-repo-sync"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Magic 8 Ball",
+          "url": "https://ondery.github.io/magic8ball/"
         }
       ]
     },
@@ -366,6 +380,7 @@
     <symbol id="i-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
     <symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
     <symbol id="i-languages" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></symbol>
+    <symbol id="i-eightball" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="9.55" r="2.45"/><circle cx="12" cy="14.45" r="2.45"/></symbol>
   </svg>
 
   <div class="site-bg" aria-hidden="true">
@@ -717,6 +732,18 @@
           <article class="project-card reveal">
             <div class="project-body">
               <div class="project-head">
+                <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-eightball"/></svg></span>
+                <h3 data-i18n="projects.magicTitle">Magic 8 Ball</h3>
+              </div>
+              <p data-i18n="projects.magicDesc">Liquid physics with your phone's motion sensors, 19 languages, and a glossy Scriptable iPhone widget.</p>
+              <div class="project-tech"><span class="tag">HTML</span><span class="tag">JavaScript</span><span class="tag">Scriptable</span></div>
+              <a href="https://ondery.github.io/magic8ball/" class="project-link" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewMagicDemo">Magic 8 Ball live demo</a>
+              <a href="https://github.com/ondery/magic8ball" class="project-link" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewMagic">Magic 8 Ball source on GitHub</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-body">
+              <div class="project-head">
                 <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-truck"/></svg></span>
                 <h3>Eskici</h3>
               </div>
@@ -734,6 +761,17 @@
               <p data-i18n="projects.tahsilatDesc">Multi-tenant payment-orchestration API routing checkouts to licensed providers by fee, instalment and health with seamless failover; card data never touches its servers.</p>
               <div class="project-tech"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Prisma</span><span class="tag">PostgreSQL RLS</span><span class="tag">Docker</span></div>
               <a href="https://github.com/tahsilat-orkestra" class="project-link" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewTahsilat">Tahsilat Orkestra organization on GitHub (private)</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-body">
+              <div class="project-head">
+                <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"/></svg></span>
+                <h3>DeponentAI</h3>
+              </div>
+              <p data-i18n="projects.deponentDesc">AI &quot;sworn-witness&quot; service issuing Ed25519-signed, hash-chained, publicly verifiable content attestations without storing files.</p>
+              <div class="project-tech"><span class="tag">Next.js 16</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">LiteLLM</span><span class="tag">C2PA</span><span class="tag">ONNX Runtime</span><span class="tag">MCP</span></div>
+              <a href="https://github.com/deponent-ai" class="project-link" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewDeponent">DeponentAI organization on GitHub (private)</a>
             </div>
           </article>
           <article class="project-card reveal">
@@ -928,9 +966,9 @@
     </footer>
   </main>
 
-  <script src="js/translations.js?v=5"></script>
-  <script src="js/translations-fr.js?v=5"></script>
-  <script src="js/translations-extra.js?v=6"></script>
+  <script src="js/translations.js?v=6"></script>
+  <script src="js/translations-fr.js?v=6"></script>
+  <script src="js/translations-extra.js?v=7"></script>
   <script src="js/theme.js?v=5"></script>
   <script src="js/i18n.js?v=5"></script>
   <script src="js/main.js?v=5"></script>

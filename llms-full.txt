@@ -24,6 +24,7 @@ Published technology areas: React, Next.js, TypeScript, Tailwind CSS, Vue.js, No
 - Quick Translator: open-source Chrome extension that translates selected text and pages in place, with text-to-speech. Source: https://github.com/ondery/quick-translator
 - Trainer Studio: public, open-source, local-first studio for labeling images and training custom YOLO object-detection models, with a guided step-by-step mode and an expert mode. Source: https://github.com/ondery/TrainerStudio
 - Multi Repo Sync: public, open-source VS Code and Cursor sidebar for Git and GitHub actions across many repositories. Sync is only one step. Source: https://github.com/ondery/multi-repo-sync
+- Magic 8 Ball: open-source web app with liquid physics driven by the phone's motion sensors, 19 languages, and a glossy Scriptable iPhone widget. Source: https://github.com/ondery/magic8ball. Live demo: https://ondery.github.io/magic8ball/
 
 Other portfolio projects (Eskici, Tahsilat Orkestra, DeponentAI, Golder, Sera Platformu, Meridian Fractional, MiLED, AudioForge Pro, RAGFlow, ONLYOFFICE, Outliner, World Cup 2026, NeuraFlow) are described on the portfolio. Several organizations are private.
 

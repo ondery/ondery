@@ -218,6 +218,7 @@ window.OnderyTranslations.fr = {
     viewOrg: "Organisation GitHub →",
     eskiciDesc: "Service gratuit d'enlèvement d'objets encombrants, avec transport par appel d'offres, entrepôts régionaux et place de marché d'occasion à petits prix.",
     tahsilatDesc: "API d'orchestration de paiements multi-tenant qui oriente chaque paiement vers des prestataires agréés selon les frais, le paiement en plusieurs fois et leur disponibilité, avec bascule transparente ; les données de carte ne transitent jamais par ses serveurs.",
+    deponentDesc: "Service d'IA « témoin assermenté » qui délivre des attestations de contenu signées Ed25519, chaînées par hachage et vérifiables publiquement, sans stocker les fichiers.",
     golderDesc: "E-commerce de bijoux en or tarifés selon le cours de l'or en temps réel, avec prix verrouillé au paiement, ventes en boutique et facturation électronique.",
     seraDesc: "Supervision et pilotage à distance multi-tenant des équipements de serre (capteurs, vannes, ouvrants, caméras) via MQTT.",
     meridianDesc: "Propriété fractionnée et tokenisée d'actifs réels sur Avalanche, avec place de marché, gouvernance et partage des revenus.",
